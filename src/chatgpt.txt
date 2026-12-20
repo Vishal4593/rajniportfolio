@@ -1,0 +1,8 @@
+Allow "Send email on your behalf" permission during connection.
+Both Gmail and Google Apps accounts are supported.
+
+my emailjs showing this error for testing:
+
+412 Gmail_API: Not found the sessional location
+
+how to fix
